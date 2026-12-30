@@ -11,6 +11,7 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 - [Dowon](#dowon)
 - [narassvetah](#narassvetah)
 - [Sherefox](#sherefox)
+- [Von Bismarck](#von-bismarck)
 
 ---
 
@@ -128,6 +129,18 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 ---
 
+### Von Bismarck
+
+[GitHub](https://github.com/VonBismarck1986)
+
+**Plugins**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CryOdin](https://github.com/VonBismarck1986/CryOdin) | 5.7 | In-game voice and text chat through 4Players ODIN, with 3D voices, HRTF, reverb, radio effects, push to talk and dedicated server support. Works without engine changes. | `voip` `voice-chat` `text-chat` `audio` `multiplayer` `networking` `dedicated-server` `schematyc` `components` | Uses the [ODIN SDK](https://github.com/4Players/odin-sdk) by 4Players and [miniaudio](https://miniaud.io/) | Prebuilt or build from source | [Releases](https://github.com/VonBismarck1986/CryOdin/releases) | ODIN SDK 2.x (`odin.dll` and `odin_crypto.dll`); ODIN is an online service, see 4Players for access and pricing; CRYENGINE source if building | Described by the author as a first attempt; plays voices through miniaudio, not CryAudio | - | C++ | English | Not stated | 2026-11-03 | 2026-11-03 | - |
+
+---
+
 ## Entry format
 
 Each member gets one section, with one table per category. Leave out the ones that would be empty, and sort entries by name.
@@ -166,4 +179,4 @@ Use `-` when something is not stated or does not apply. Link to the original aut
 
 A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
 
-`ai` `ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `cel-shading` `channel-packing` `characters` `cinematics` `color-grading` `components` `decals` `editor` `exporter` `fbx` `flowgraph` `gameplay` `gamesdk` `image-conversion` `lens-effects` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `multiplayer` `naming` `pbr` `physics` `post-process` `python` `ragdoll` `reference` `rendering` `schematyc` `scripting` `shaders` `stylized` `terrain` `textures` `thumbnails` `time-of-day` `tracking` `triggers` `tutorial` `ui` `vegetation` `vertex-color` `video` `weapons`
+`ai` `ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `cel-shading` `channel-packing` `characters` `cinematics` `color-grading` `components` `decals` `dedicated-server` `editor` `exporter` `fbx` `flowgraph` `gameplay` `gamesdk` `image-conversion` `lens-effects` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `multiplayer` `naming` `networking` `pbr` `physics` `post-process` `python` `ragdoll` `reference` `rendering` `schematyc` `scripting` `shaders` `stylized` `terrain` `text-chat` `textures` `thumbnails` `time-of-day` `tracking` `triggers` `tutorial` `ui` `vegetation` `vertex-color` `video` `voice-chat` `voip` `weapons`
