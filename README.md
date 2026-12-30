@@ -7,6 +7,7 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 <!-- Keep members in alphabetical order, here and below. -->
 
 - [Dowon](#dowon)
+- [narassvetah](#narassvetah)
 - [Sherefox](#sherefox)
 
 ---
@@ -20,6 +21,18 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 | Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Vertex Color Master Adv CE](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE) | - | Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending. | `blender` `vertex-color` `vegetation` `ambient-occlusion` `baking` | Fork of [Vertex Color Master](https://github.com/andyp123/blender_vertex_color_master) by Andrew Palmer | Prebuilt, installed from disk as a Blender extension | [Releases](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE/releases) | Blender 4.2 or newer (targets 5.3) | Detail Bending is in release 0.94.0; Grass Patch, Merged Mesh and Touch Bending are only in the source (0.95.0) so far; Boolean breakable is planned | [Images in README](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE#readme) | Python | English | GPL-3.0-or-later | 2026-12-08 | 2026-12-12 | - |
+
+---
+
+### narassvetah
+
+[GitHub](https://github.com/narassvetah) · [Patreon](https://www.patreon.com/cw/narassvewtah) · [Boosty](https://boosty.to/narassvetah/donate?forPost=12779885)
+
+**Tools**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CHERNOZEM FORGE](https://github.com/narassvetah/CHERNOZEM-FORGE) | - | Desktop toolkit for naming, batch renaming and converting textures and other game assets, with a CRYENGINE profile that includes `_ddna` packing. Also has profiles for Unreal Engine, Unity, Godot and UNIGINE. | `assets` `textures` `naming` `batch-rename` `image-conversion` `pbr` `channel-packing` | - | Installer, or run from source | [Releases](https://github.com/narassvetah/CHERNOZEM-FORGE/releases) | Windows 10/11; Python 3.11 or newer if running from source | DDNA textures are packed as PNG and still need the CRYENGINE Resource Compiler; interface in 33 language variants, only English and Russian complete | - | Python | English, Russian | MIT | 2026-11-29 | 2026-12-04 | - |
 
 ---
 
@@ -105,4 +118,4 @@ Use `-` when something is not stated or does not apply. Link to the original aut
 
 A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
 
-`ambient-occlusion` `android` `assets` `audio` `automation` `baking` `blender` `camera` `cinematics` `color-grading` `decals` `editor` `fbx` `flowgraph` `lighting` `manual` `materials` `megascans` `motion-blur` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
+`ambient-occlusion` `android` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `channel-packing` `cinematics` `color-grading` `decals` `editor` `fbx` `flowgraph` `image-conversion` `lighting` `manual` `materials` `megascans` `motion-blur` `naming` `pbr` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
