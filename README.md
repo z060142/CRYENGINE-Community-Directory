@@ -18,7 +18,7 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 [GitHub](https://github.com/randomperson189)
 
-**Feature patches**
+**Shaders**
 
 | Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -133,7 +133,8 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 Each member gets one section, with one table per category. Leave out the ones that would be empty, and sort entries by name.
 
 - **Engine branches**: complete customized versions of the engine
-- **Feature patches**: changes to apply to the engine source or its shaders, each adding or fixing one feature
+- **Feature patches**: changes to apply to the engine source, each adding or fixing one feature
+- **Shaders**: shader files only, no engine source changes
 - **Plugins**: engine or Sandbox plugins, including Python ones
 - **Project templates**: game projects and templates to build your own game on
 - **Tools**: programs, apps and add-ons for other software (such as Blender) that run outside the engine
