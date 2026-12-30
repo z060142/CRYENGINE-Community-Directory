@@ -16,43 +16,43 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 **Engine branches**
 
-| Name | Engine version | Description |
-| --- | --- | --- |
-| [ReC Sandbox](https://github.com/z060142/ReC-Sandbox) | 5.7.1 | Customized engine build for virtual film making, with a physical camera, scene-referred lighting and colour grading. |
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ReC Sandbox](https://github.com/z060142/ReC-Sandbox) | 5.7.1 | Customized engine build for virtual film making, with a physical camera, scene-referred lighting and colour grading. | `rendering` `camera` `color-grading` `post-process` `lighting` `cinematics` `tracking` | - | Patch series or file overlay, then build | Source | CRYENGINE 5.7.1 source and SDKs, Visual Studio 2022 | Direct3D 11 only | - | C++, Python | English | MIT (original work), CRYENGINE license (engine-derived parts) | 2026-08-25 | 2026-12-30 | ReC PhoneTracker, Better Motion Blur, Terrain System Upgrade, Meld Decal, CrythonNative |
 
 **Feature patches**
 
-| Name | Engine version | Description |
-| --- | --- | --- |
-| [Asset Browser Thumbnail Improvements](https://github.com/z060142/CE-assets-thumbnail-update) | 5.7.1 | Engine patch that fixes and improves the stock thumbnail generation. |
-| [Better Motion Blur](https://github.com/z060142/CE-5.7.1-Better-Motion-Blur) | 5.7.1 | Engine patch that adds a second, depth-aware motion blur filter. |
-| [CORTDO](https://github.com/z060142/CTDO) | 5.7.1 | Engine patch for more accurate directional occlusion than the stock SSDO, building on [CORTAO](https://github.com/theagentd/CORTAO) by Daniel Isheden. |
-| [Meld Decal](https://github.com/z060142/Meld-Decal) | 5.7.1 | Engine patch version of the Meld Decal plugin. |
-| [Terrain System Upgrade](https://github.com/z060142/CE-5.7.1-Terrain-system-upgrade) | 5.7.1 | Engine patches for blending meshes into terrain, placeable terrain plates and non-destructive baking. |
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Asset Browser Thumbnail Improvements](https://github.com/z060142/CE-assets-thumbnail-update) | 5.7.1 | Engine patch that fixes and improves the stock thumbnail generation. | `editor` `assets` `thumbnails` | - | Patch or file overlay, then build | Source | CRYENGINE 5.7.1 source | - | - | C++ | English | Not stated | 2026-07-22 | 2026-07-22 | AssetThumbnailStudio |
+| [Better Motion Blur](https://github.com/z060142/CE-5.7.1-Better-Motion-Blur) | 5.7.1 | Engine patch that adds a second, depth-aware motion blur filter. | `rendering` `post-process` `motion-blur` | - | Patch, then build | Source | CRYENGINE 5.7.1 source | Tested on DX11 inside ReC Sandbox; the standalone patch was built but not run | - | C++, HLSL | English | MIT (original work), CRYENGINE license (engine-derived parts) | 2026-12-30 | 2026-12-30 | ReC Sandbox |
+| [CORTDO](https://github.com/z060142/CTDO) | 5.7.1 | Engine patch for more accurate directional occlusion than the stock SSDO, building on [CORTAO](https://github.com/theagentd/CORTAO) by Daniel Isheden. | `rendering` `ambient-occlusion` `lighting` | [CORTAO](https://github.com/theagentd/CORTAO) by Daniel Isheden | Patch, then build | Source | CRYENGINE 5.7.1 source | Run on DX11 only; DX12 and Vulkan compile but are untested | - | C++, HLSL, Python | English, Traditional Chinese | CRYENGINE license (patch), MIT (CORTAO port) | 2026-12-02 | 2026-12-30 | - |
+| [Meld Decal](https://github.com/z060142/Meld-Decal) | 5.7.1 | Engine patch version of the Meld Decal plugin. | `rendering` `decals` `materials` | - | Patch, then build | Source | CRYENGINE 5.7.1 source | - | [Video](https://www.youtube.com/watch?v=uLiv10fIpzY) | C++, HLSL | English | MIT (original work), CRYENGINE license (engine-derived parts) | 2026-12-11 | 2026-12-11 | Meld Decal plugin (use one or the other) |
+| [Terrain System Upgrade](https://github.com/z060142/CE-5.7.1-Terrain-system-upgrade) | 5.7.1 | Engine patches for blending meshes into terrain, placeable terrain plates and non-destructive baking. | `terrain` `rendering` `materials` `editor` | - | Patch series, then build | Source | CRYENGINE 5.7.1 source | - | - | C++ | English | MIT (original work), CRYENGINE license (engine-derived parts) | 2026-09-02 | 2026-12-09 | ReC Sandbox |
 
 **Plugins**
 
-| Name | Engine version | Description |
-| --- | --- | --- |
-| [AssetThumbnailStudio](https://github.com/z060142/CryAssetThumbnailStudio-Plugin) | 5.7.1 | Sandbox plugin that regenerates Asset Browser thumbnails on a lit studio stage. |
-| [CEVPlayer](https://github.com/z060142/CEVPlayer) | 5.7.1 | Video playback full screen, on materials and in UI. Rewrite of the [original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin). |
-| [CrythonNative](https://github.com/z060142/Crython-plugin) | 5.7 | Sandbox plugin that exposes the engine and editor C++ APIs to Sandbox Python. |
-| [Meld Decal plugin](https://github.com/z060142/CRYENGINE-Meld-Decal-plugin) | 5.7.1 | Blends the seam between intersecting models, without rebuilding the engine. |
-| [QuixelCEBridge](https://github.com/z060142/Quixel-CE-Bridge) | 5.7 | Sends Megascans assets from Quixel Bridge or Fab straight into Sandbox. |
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [AssetThumbnailStudio](https://github.com/z060142/CryAssetThumbnailStudio-Plugin) | 5.7.1 | Sandbox plugin that regenerates Asset Browser thumbnails on a lit studio stage. | `editor` `assets` `thumbnails` | - | Prebuilt or build from source | [Releases](https://github.com/z060142/CryAssetThumbnailStudio-Plugin/releases) | CRYENGINE source if building; CryAgentSDK optional | - | - | C++ | English | Not stated | 2026-07-17 | 2026-07-18 | Asset Browser Thumbnail Improvements |
+| [CEVPlayer](https://github.com/z060142/CEVPlayer) | 5.7.1 | Video playback full screen, on materials and in UI. Rewrite of the [original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin). | `video` `ui` `audio` `flowgraph` `schematyc` | [Original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin) | Setup script that copies, patches and builds | Source ([Releases](https://github.com/z060142/CEVPlayer/releases)) | Windows 10/11 x64, CRYENGINE 5.7.1 source, Visual Studio 2022 | - | - | C++, C | English | BSL-1.0 | 2026-11-15 | 2026-11-27 | - |
+| [CrythonNative](https://github.com/z060142/Crython-plugin) | 5.7 | Sandbox plugin that exposes the engine and editor C++ APIs to Sandbox Python. | `editor` `python` `scripting` `automation` | - | Prebuilt or build from source | [Releases](https://github.com/z060142/Crython-plugin/releases) | CRYENGINE source if building | - | - | C++ | English, Traditional Chinese | MIT | 2026-12-01 | 2026-12-01 | CRYENGINE 5.7 Python Documentation, QuixelCEBridge |
+| [Meld Decal plugin](https://github.com/z060142/CRYENGINE-Meld-Decal-plugin) | 5.7.1 | Blends the seam between intersecting models, without rebuilding the engine. | `rendering` `decals` `materials` | - | Prebuilt or build from source | [Releases](https://github.com/z060142/CRYENGINE-Meld-Decal-plugin/releases) | Two shader files added to the engine folder; source and Visual Studio 2022 if building | - | [Video](https://www.youtube.com/watch?v=uLiv10fIpzY) | C++, HLSL | English | MIT (original work), CRYENGINE license (engine-derived parts) | 2026-12-11 | 2026-12-11 | Meld Decal (use one or the other) |
+| [QuixelCEBridge](https://github.com/z060142/Quixel-CE-Bridge) | 5.7 | Sends Megascans assets from Quixel Bridge or Fab straight into Sandbox. | `assets` `materials` `textures` `megascans` `fbx` `python` | - | Copy folder, nothing to build | [Releases](https://github.com/z060142/Quixel-CE-Bridge/releases) | Quixel Bridge or Fab; PySide2 for the panel | - | - | Python | English | Not stated | 2026-11-09 | 2026-11-30 | CryEngine Texture Processor |
 
 **Tools**
 
-| Name | Engine version | Description |
-| --- | --- | --- |
-| [CryEngine Texture Processor](https://github.com/z060142/Cryengine-Texture-Processor) | - | Turns PBR texture sets and FBX models into engine-ready textures and materials. |
-| [ReC PhoneTracker](https://github.com/z060142/ReC-PhoneTracker) | 5.7 | Android app that turns a phone into a 6DoF camera tracker and lens controller for ReC Sandbox. |
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CryEngine Texture Processor](https://github.com/z060142/Cryengine-Texture-Processor) | - | Turns PBR texture sets and FBX models into engine-ready textures and materials. | `assets` `materials` `textures` `fbx` | - | Prebuilt or build from source | [Releases](https://github.com/z060142/Cryengine-Texture-Processor/releases) | Windows; RC.exe from CRYENGINE for DDS output; Rust if building | - | - | Rust, Python | English, Chinese | Not stated | 2025-04-06 | 2026-12-09 | QuixelCEBridge |
+| [ReC PhoneTracker](https://github.com/z060142/ReC-PhoneTracker) | 5.7 | Android app that turns a phone into a 6DoF camera tracker and lens controller for ReC Sandbox. | `camera` `tracking` `cinematics` `android` | - | Build from source | Source | Android phone with ARCore, ReC Sandbox; Android Studio or JDK 17 to build | Android only | - | Kotlin | English | Not stated | 2026-09-26 | 2026-09-26 | ReC Sandbox |
 
 **Documentation**
 
-| Name | Engine version | Description |
-| --- | --- | --- |
-| [CRYENGINE 5.7 Documentation](https://github.com/z060142/CRYENGINE-5.7-Documents) | 5.7 | Unofficial Markdown conversion of Crytek's official documentation. |
-| [CRYENGINE 5.7 Python Documentation](https://github.com/z060142/CRYENGINE-5.7-python-documents) | 5.7 | Unofficial guide and API reference for Python in Sandbox, in English and Chinese. |
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CRYENGINE 5.7 Documentation](https://github.com/z060142/CRYENGINE-5.7-Documents) | 5.7 | Unofficial Markdown conversion of Crytek's official documentation. | `reference` `manual` | Original text by Crytek GmbH | None, read online | Source | - | - | - | Markdown | English | Content is the property of Crytek GmbH | 2026-06-20 | 2026-06-21 | CRYENGINE 5.7 Python Documentation |
+| [CRYENGINE 5.7 Python Documentation](https://github.com/z060142/CRYENGINE-5.7-python-documents) | 5.7 | Unofficial guide and API reference for Python in Sandbox, in English and Chinese. | `reference` `python` `scripting` `editor` `tutorial` | - | None, read online | Source | - | - | - | Markdown | English, Traditional Chinese, Simplified Chinese | Not stated | 2026-06-19 | 2026-06-21 | CrythonNative, CRYENGINE 5.7 Documentation |
 
 ---
 
@@ -73,9 +73,23 @@ Each member gets one section, with one table per category. Leave out the ones th
 
 **Tools**
 
-| Name | Engine version | Description |
-| --- | --- | --- |
-| [Name](https://example.com) | 5.7 | One sentence on what it does. |
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Name](https://example.com) | 5.7 | One sentence on what it does. | `tag` | - | Prebuilt | [Releases](https://example.com) | Windows | - | - | C++ | English | MIT | 2026-01-01 | 2026-01-01 | - |
 ```
 
-Use `-` when the engine version is not stated. Link to the original author's page rather than a re-upload. List a fork only if it has its own changes, and credit the original author in the description.
+- **Credits**: original author or work it is based on
+- **Status**: what has been tested or is known not to work, as stated by the author
+- **Demo**: video or playable build
+- **Docs language**: languages the documentation is written in
+- **License**: `Not stated` when the repository has none, which means permission to reuse has not been given
+- **First published / Last updated**: dates of the repository, as of when the entry was last edited
+- **Related**: other entries it works with, replaces or is part of
+
+Use `-` when something is not stated or does not apply. Link to the original author's page rather than a re-upload. List a fork only if it has its own changes, and credit the original author in the description.
+
+## Tags
+
+A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
+
+`ambient-occlusion` `android` `assets` `audio` `automation` `camera` `cinematics` `color-grading` `decals` `editor` `fbx` `flowgraph` `lighting` `manual` `materials` `megascans` `motion-blur` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `video`
