@@ -41,6 +41,12 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 [GitHub](https://github.com/narassvetah) · [Patreon](https://www.patreon.com/cw/narassvewtah) · [Boosty](https://boosty.to/narassvetah/donate?forPost=12779885)
 
+**Engine branches**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CRYENGINE-5.6.7](https://github.com/narassvetah/CRYENGINE-5.6.7) | 5.6.7 | Engine branch with Lumetri-style colour grading in the environment editor, lens rain effects, and added scope lens, glass liquid and metal flakes shaders. | `rendering` `color-grading` `post-process` `shaders` `time-of-day` `lens-effects` `editor` | Fork of [derplayer/CRYENGINE-5.6.7](https://github.com/derplayer/CRYENGINE-5.6.7) | Build from source | Source | Visual Studio and the CRYENGINE SDKs | No feature documentation; the description is based on the code changes | - | C++, HLSL | - | CRYENGINE license | 2026-10-22 | 2026-12-26 | - |
+
 **Tools**
 
 | Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
@@ -131,4 +137,4 @@ Use `-` when something is not stated or does not apply. Link to the original aut
 
 A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
 
-`ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `channel-packing` `characters` `cinematics` `color-grading` `decals` `editor` `exporter` `fbx` `flowgraph` `image-conversion` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `naming` `pbr` `physics` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
+`ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `channel-packing` `characters` `cinematics` `color-grading` `decals` `editor` `exporter` `fbx` `flowgraph` `image-conversion` `lens-effects` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `naming` `pbr` `physics` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `shaders` `terrain` `textures` `thumbnails` `time-of-day` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
