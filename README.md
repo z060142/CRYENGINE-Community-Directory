@@ -6,7 +6,20 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 <!-- Keep members in alphabetical order, here and below. -->
 
+- [Dowon](#dowon)
 - [Sherefox](#sherefox)
+
+---
+
+### Dowon
+
+[GitHub](https://github.com/cryenginecitadel-Dowon)
+
+**Tools**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Vertex Color Master Adv CE](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE) | - | Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending. | `blender` `vertex-color` `vegetation` `ambient-occlusion` `baking` | Fork of [Vertex Color Master](https://github.com/andyp123/blender_vertex_color_master) by Andrew Palmer | Prebuilt, installed from disk as a Blender extension | [Releases](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE/releases) | Blender 4.2 or newer (targets 5.3) | Detail Bending is in release 0.94.0; Grass Patch, Merged Mesh and Touch Bending are only in the source (0.95.0) so far; Boolean breakable is planned | [Images in README](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE#readme) | Python | English | GPL-3.0-or-later | 2026-12-08 | 2026-12-12 | - |
 
 ---
 
@@ -63,7 +76,7 @@ Each member gets one section, with one table per category. Leave out the ones th
 - **Engine branches**: complete customized versions of the engine
 - **Feature patches**: changes to apply to the engine source, each adding or fixing one feature
 - **Plugins**: engine or Sandbox plugins, including Python ones
-- **Tools**: standalone programs and apps that run outside the engine
+- **Tools**: programs, apps and add-ons for other software (such as Blender) that run outside the engine
 - **Documentation**: manuals, references and tutorials
 
 ```markdown
@@ -80,7 +93,7 @@ Each member gets one section, with one table per category. Leave out the ones th
 
 - **Credits**: original author or work it is based on
 - **Status**: what has been tested or is known not to work, as stated by the author
-- **Demo**: video or playable build
+- **Demo**: video, images or playable build
 - **Docs language**: languages the documentation is written in
 - **License**: `Not stated` when the repository has none, which means permission to reuse has not been given
 - **First published / Last updated**: dates of the repository, as of when the entry was last edited
@@ -92,4 +105,4 @@ Use `-` when something is not stated or does not apply. Link to the original aut
 
 A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
 
-`ambient-occlusion` `android` `assets` `audio` `automation` `camera` `cinematics` `color-grading` `decals` `editor` `fbx` `flowgraph` `lighting` `manual` `materials` `megascans` `motion-blur` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `video`
+`ambient-occlusion` `android` `assets` `audio` `automation` `baking` `blender` `camera` `cinematics` `color-grading` `decals` `editor` `fbx` `flowgraph` `lighting` `manual` `materials` `megascans` `motion-blur` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
