@@ -6,9 +6,22 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 <!-- Keep members in alphabetical order, here and below. -->
 
+- [brickengineer](#brickengineer)
 - [Dowon](#dowon)
 - [narassvetah](#narassvetah)
 - [Sherefox](#sherefox)
+
+---
+
+### brickengineer
+
+[GitHub](https://github.com/brickengineer)
+
+**Tools**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [BCRYExporter](https://github.com/brickengineer/BCRYExporter) | - | Blender add-on that exports models, characters, animations, physics proxies and materials to CRYENGINE without going through FBX. | `blender` `exporter` `assets` `materials` `characters` `animation` `physics` `lod` | Started by [AFCStudio](https://github.com/AFCStudio/BCRYExporter), continued by [LeonidasWhite](https://github.com/LeonidasWhite/BCRYExporter) for Blender 2.79-2.8; full author list in the source | Copy folder, nothing to build | [Releases](https://github.com/brickengineer/BCRYExporter/releases) | Blender 4.5 LTS (tags for 4.2 to 4.4 available); Resource Compiler from CRYENGINE | Does not support Blender 5.0 or newer, which removed the COLLADA support it relies on; still maintained for 4.5 | - | Python | English ([PDF manual](https://github.com/brickengineer/BCRYExporter/blob/master/BCry_Exporter_Document.pdf)) | GPL-2.0-or-later (stated in the source files) | 2021-01-09 | 2026-11-16 | - |
 
 ---
 
@@ -118,4 +131,4 @@ Use `-` when something is not stated or does not apply. Link to the original aut
 
 A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
 
-`ambient-occlusion` `android` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `channel-packing` `cinematics` `color-grading` `decals` `editor` `fbx` `flowgraph` `image-conversion` `lighting` `manual` `materials` `megascans` `motion-blur` `naming` `pbr` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
+`ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `channel-packing` `characters` `cinematics` `color-grading` `decals` `editor` `exporter` `fbx` `flowgraph` `image-conversion` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `naming` `pbr` `physics` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `terrain` `textures` `thumbnails` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
