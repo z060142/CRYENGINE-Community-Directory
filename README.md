@@ -6,10 +6,37 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 
 <!-- Keep members in alphabetical order, here and below. -->
 
+- [BingLeon](#bingleon)
 - [brickengineer](#brickengineer)
 - [Dowon](#dowon)
 - [narassvetah](#narassvetah)
 - [Sherefox](#sherefox)
+
+---
+
+### BingLeon
+
+[GitHub](https://github.com/randomperson189)
+
+**Feature patches**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CE5-CelShader](https://github.com/randomperson189/CE5-CelShader) | 5.7.1 | Cel shader for CRYENGINE 5, made of shader files only. | `rendering` `shaders` `cel-shading` `stylized` | - | Copy the prebuilt pak into the engine folder | [Releases](https://github.com/randomperson189/CE5-CelShader/releases) | - | - | [Image in README](https://github.com/randomperson189/CE5-CelShader#readme) | HLSL | English | MIT | 2026-10-04 | 2026-10-04 | - |
+
+**Plugins**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ComponentsPlus](https://github.com/randomperson189/ComponentsPlus) | 5.7 | Adds helper components that expose more engine functions to Schematyc and C++, such as animation, physics, ragdoll, camera, network and behavior tree helpers. | `schematyc` `components` `animation` `physics` `ragdoll` `camera` `multiplayer` `ai` | CollisionMask component from Crytek's GalaxSys sample; logo by [PixelAZ](https://github.com/77pixelAZ) | Copy the prebuilt DLL folders and add it to the project file | Source, prebuilt DLLs in `bin` | - | - | - | C++ | English | MIT | 2026-04-12 | 2026-12-30 | GameSDK-New |
+| [ECS-AreaTrigger](https://github.com/randomperson189/ECS-AreaTrigger) | 5.7 | AreaTrigger as an entity component, with a Flow Graph node. | `components` `triggers` `flowgraph` `gameplay` | - | Copy the prebuilt DLL folders and add it to the project file | Source, prebuilt DLLs in `bin` | - | - | [Image in README](https://github.com/randomperson189/ECS-AreaTrigger#readme) | C++ | English | MIT | 2026-04-14 | 2026-10-04 | GameSDK-New |
+
+**Project templates**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GameSDK-New](https://github.com/randomperson189/GameSDK-New) | 5.7 | Port of GameSDK to CRYENGINE 5's entity component system and Schematyc, with player, weapons, inventory, NPCs and game rules. | `gamesdk` `schematyc` `components` `gameplay` `weapons` `ai` `flowgraph` | Based on Crytek's GameSDK | Open as a project, prebuilt DLL included | Source | About 6 GB for the repository | In development; bugs and unfinished features expected | - | C++ | English | Not stated | 2026-05-16 | 2026-12-29 | ComponentsPlus, ECS-AreaTrigger |
+| [Improved CE5 Project Templates](https://github.com/randomperson189/Improved-CE5-Project-Templates) | 5.7.1 | Improved versions of the default project templates, with movement fixes, jumping and added Schematyc variations. | `schematyc` `components` `gameplay` `multiplayer` | Based on Crytek's default templates | Copy over the engine's Templates folder, replacing files | Source | - | - | [Image in README](https://github.com/randomperson189/Improved-CE5-Project-Templates#readme) | C++, C# | English | Not stated | 2026-04-15 | 2026-10-08 | - |
 
 ---
 
@@ -106,8 +133,9 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 Each member gets one section, with one table per category. Leave out the ones that would be empty, and sort entries by name.
 
 - **Engine branches**: complete customized versions of the engine
-- **Feature patches**: changes to apply to the engine source, each adding or fixing one feature
+- **Feature patches**: changes to apply to the engine source or its shaders, each adding or fixing one feature
 - **Plugins**: engine or Sandbox plugins, including Python ones
+- **Project templates**: game projects and templates to build your own game on
 - **Tools**: programs, apps and add-ons for other software (such as Blender) that run outside the engine
 - **Documentation**: manuals, references and tutorials
 
@@ -137,4 +165,4 @@ Use `-` when something is not stated or does not apply. Link to the original aut
 
 A tag says what an entry is about, not what kind of entry it is. Use as many as fit: add a tag if someone searching for it would want to find the entry. Pick from this list first, and add new ones here.
 
-`ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `channel-packing` `characters` `cinematics` `color-grading` `decals` `editor` `exporter` `fbx` `flowgraph` `image-conversion` `lens-effects` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `naming` `pbr` `physics` `post-process` `python` `reference` `rendering` `schematyc` `scripting` `shaders` `terrain` `textures` `thumbnails` `time-of-day` `tracking` `tutorial` `ui` `vegetation` `vertex-color` `video`
+`ai` `ambient-occlusion` `android` `animation` `assets` `audio` `automation` `baking` `batch-rename` `blender` `camera` `cel-shading` `channel-packing` `characters` `cinematics` `color-grading` `components` `decals` `editor` `exporter` `fbx` `flowgraph` `gameplay` `gamesdk` `image-conversion` `lens-effects` `lighting` `lod` `manual` `materials` `megascans` `motion-blur` `multiplayer` `naming` `pbr` `physics` `post-process` `python` `ragdoll` `reference` `rendering` `schematyc` `scripting` `shaders` `stylized` `terrain` `textures` `thumbnails` `time-of-day` `tracking` `triggers` `tutorial` `ui` `vegetation` `vertex-color` `video` `weapons`
