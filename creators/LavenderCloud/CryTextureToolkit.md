@@ -8,7 +8,7 @@ PowerShell tool with a simple menu for packing and converting textures: gloss in
 | **Category** | Tools |
 | **Tags** | `textures` `materials` `pbr` `channel-packing` `image-conversion` |
 | **Install** | Run the script with PowerShell, nothing to build |
-| **Download** | [Discord](https://discord.com/channels/281533815824973824/1573568253098328245) (server members only) |
+| **Download** | [Discord](https://discord.com/channels/281533815824973824/1573568253098328245) (need to be in the server) |
 | **Requires** | Windows, [ImageMagick](https://imagemagick.org/) 7 |
 | **Written in** | PowerShell |
 | **Docs language** | English |

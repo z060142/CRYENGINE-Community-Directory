@@ -1,80 +1,80 @@
 # CRYENGINE Community Directory
 
-A directory of engine branches, patches, shaders, plugins, project templates, tools and documentation made by members of the CRYENGINE community. This repository is only an index: every entry links to its author's own page.
+A directory of engine branches, patches, shaders, plugins, project templates, tools and documentation made by the CRYENGINE community. This repository is only an index: every entry links to its author's own page.
 
-Each member has a folder in [members](members/), with one file per entry. Entries can also be browsed [by tag](TAGS.md).
+Each creator has a folder in [creators](creators/), with one file per entry. Entries can also be browsed [by tag](TAGS.md).
 
 <!-- index:start -->
 
-## Members
+## Creators
 
-| Member | Entries |
+| Creator | Entries |
 | --- | --- |
-| [BingLeon](members/BingLeon/) | [CE5-CelShader](members/BingLeon/CE5-CelShader.md), [ComponentsPlus](members/BingLeon/ComponentsPlus.md), [ECS-AreaTrigger](members/BingLeon/ECS-AreaTrigger.md), [GameSDK-New](members/BingLeon/GameSDK-New.md), [Improved CE5 Project Templates](members/BingLeon/Improved-CE5-Project-Templates.md) |
-| [brickengineer](members/brickengineer/) | [BCRYExporter](members/brickengineer/BCRYExporter.md) |
-| [Dowon](members/Dowon/) | [Vertex Color Master Adv CE](members/Dowon/Vertex-Color-Master-Adv-CE.md) |
-| [LavenderCloud](members/LavenderCloud/) | [CryTextureToolkit](members/LavenderCloud/CryTextureToolkit.md) |
-| [narassvetah](members/narassvetah/) | [CHERNOZEM FORGE](members/narassvetah/CHERNOZEM-FORGE.md), [CRYENGINE-5.6.7](members/narassvetah/CRYENGINE-5.6.7.md) |
-| [Sherefox](members/Sherefox/) | [Asset Browser Thumbnail Improvements](members/Sherefox/Asset-Browser-Thumbnail-Improvements.md), [AssetThumbnailStudio](members/Sherefox/AssetThumbnailStudio.md), [Better Motion Blur](members/Sherefox/Better-Motion-Blur.md), [CEVPlayer](members/Sherefox/CEVPlayer.md), [CORTDO](members/Sherefox/CORTDO.md), [CRYENGINE 5.7 Documentation](members/Sherefox/CRYENGINE-5.7-Documentation.md), [CRYENGINE 5.7 Python Documentation](members/Sherefox/CRYENGINE-5.7-Python-Documentation.md), [CryEngine Texture Processor](members/Sherefox/CryEngine-Texture-Processor.md), [CrythonNative](members/Sherefox/CrythonNative.md), [Meld Decal](members/Sherefox/Meld-Decal.md), [Meld Decal plugin](members/Sherefox/Meld-Decal-plugin.md), [QuixelCEBridge](members/Sherefox/QuixelCEBridge.md), [ReC PhoneTracker](members/Sherefox/ReC-PhoneTracker.md), [ReC Sandbox](members/Sherefox/ReC-Sandbox.md), [Terrain System Upgrade](members/Sherefox/Terrain-System-Upgrade.md) |
-| [Von Bismarck](members/Von%20Bismarck/) | [CryNoesis](members/Von%20Bismarck/CryNoesis.md), [CryOdin](members/Von%20Bismarck/CryOdin.md) |
+| [BingLeon](creators/BingLeon/) | [CE5-CelShader](creators/BingLeon/CE5-CelShader.md), [ComponentsPlus](creators/BingLeon/ComponentsPlus.md), [ECS-AreaTrigger](creators/BingLeon/ECS-AreaTrigger.md), [GameSDK-New](creators/BingLeon/GameSDK-New.md), [Improved CE5 Project Templates](creators/BingLeon/Improved-CE5-Project-Templates.md) |
+| [brickengineer](creators/brickengineer/) | [BCRYExporter](creators/brickengineer/BCRYExporter.md) |
+| [Dowon](creators/Dowon/) | [Vertex Color Master Adv CE](creators/Dowon/Vertex-Color-Master-Adv-CE.md) |
+| [LavenderCloud](creators/LavenderCloud/) | [CryTextureToolkit](creators/LavenderCloud/CryTextureToolkit.md) |
+| [narassvetah](creators/narassvetah/) | [CHERNOZEM FORGE](creators/narassvetah/CHERNOZEM-FORGE.md), [CRYENGINE-5.6.7](creators/narassvetah/CRYENGINE-5.6.7.md) |
+| [Sherefox](creators/Sherefox/) | [Asset Browser Thumbnail Improvements](creators/Sherefox/Asset-Browser-Thumbnail-Improvements.md), [AssetThumbnailStudio](creators/Sherefox/AssetThumbnailStudio.md), [Better Motion Blur](creators/Sherefox/Better-Motion-Blur.md), [CEVPlayer](creators/Sherefox/CEVPlayer.md), [CORTDO](creators/Sherefox/CORTDO.md), [CRYENGINE 5.7 Documentation](creators/Sherefox/CRYENGINE-5.7-Documentation.md), [CRYENGINE 5.7 Python Documentation](creators/Sherefox/CRYENGINE-5.7-Python-Documentation.md), [CryEngine Texture Processor](creators/Sherefox/CryEngine-Texture-Processor.md), [CrythonNative](creators/Sherefox/CrythonNative.md), [Meld Decal](creators/Sherefox/Meld-Decal.md), [Meld Decal plugin](creators/Sherefox/Meld-Decal-plugin.md), [QuixelCEBridge](creators/Sherefox/QuixelCEBridge.md), [ReC PhoneTracker](creators/Sherefox/ReC-PhoneTracker.md), [ReC Sandbox](creators/Sherefox/ReC-Sandbox.md), [Terrain System Upgrade](creators/Sherefox/Terrain-System-Upgrade.md) |
+| [Von Bismarck](creators/Von%20Bismarck/) | [CryNoesis](creators/Von%20Bismarck/CryNoesis.md), [CryOdin](creators/Von%20Bismarck/CryOdin.md) |
 
 ## Categories
 
 ### Engine branches
 
-- [CRYENGINE-5.6.7](members/narassvetah/CRYENGINE-5.6.7.md) by narassvetah: Engine branch with Lumetri-style colour grading in the environment editor, lens rain effects, and added scope lens, glass liquid and metal flakes shaders.
-- [ReC Sandbox](members/Sherefox/ReC-Sandbox.md) by Sherefox: Customized engine build for virtual film making, with a physical camera, scene-referred lighting and colour grading.
+- [CRYENGINE-5.6.7](creators/narassvetah/CRYENGINE-5.6.7.md) by narassvetah: Engine branch with Lumetri-style colour grading in the environment editor, lens rain effects, and added scope lens, glass liquid and metal flakes shaders.
+- [ReC Sandbox](creators/Sherefox/ReC-Sandbox.md) by Sherefox: Customized engine build for virtual film making, with a physical camera, scene-referred lighting and colour grading.
 
 ### Feature patches
 
-- [Asset Browser Thumbnail Improvements](members/Sherefox/Asset-Browser-Thumbnail-Improvements.md) by Sherefox: Engine patch that fixes and improves the stock thumbnail generation.
-- [Better Motion Blur](members/Sherefox/Better-Motion-Blur.md) by Sherefox: Engine patch that adds a second, depth-aware motion blur filter.
-- [CORTDO](members/Sherefox/CORTDO.md) by Sherefox: Engine patch for more accurate directional occlusion than the stock SSDO, building on [CORTAO](https://github.com/theagentd/CORTAO) by Daniel Isheden.
-- [Meld Decal](members/Sherefox/Meld-Decal.md) by Sherefox: Engine patch version of the Meld Decal plugin.
-- [Terrain System Upgrade](members/Sherefox/Terrain-System-Upgrade.md) by Sherefox: Engine patches for blending meshes into terrain, placeable terrain plates and non-destructive baking.
+- [Asset Browser Thumbnail Improvements](creators/Sherefox/Asset-Browser-Thumbnail-Improvements.md) by Sherefox: Engine patch that fixes and improves the stock thumbnail generation.
+- [Better Motion Blur](creators/Sherefox/Better-Motion-Blur.md) by Sherefox: Engine patch that adds a second, depth-aware motion blur filter.
+- [CORTDO](creators/Sherefox/CORTDO.md) by Sherefox: Engine patch for more accurate directional occlusion than the stock SSDO, building on [CORTAO](https://github.com/theagentd/CORTAO) by Daniel Isheden.
+- [Meld Decal](creators/Sherefox/Meld-Decal.md) by Sherefox: Engine patch version of the Meld Decal plugin.
+- [Terrain System Upgrade](creators/Sherefox/Terrain-System-Upgrade.md) by Sherefox: Engine patches for blending meshes into terrain, placeable terrain plates and non-destructive baking.
 
 ### Shaders
 
-- [CE5-CelShader](members/BingLeon/CE5-CelShader.md) by BingLeon: Cel shader for CRYENGINE 5, made of shader files only.
+- [CE5-CelShader](creators/BingLeon/CE5-CelShader.md) by BingLeon: Cel shader for CRYENGINE 5, made of shader files only.
 
 ### Plugins
 
-- [AssetThumbnailStudio](members/Sherefox/AssetThumbnailStudio.md) by Sherefox: Sandbox plugin that regenerates Asset Browser thumbnails on a lit studio stage.
-- [CEVPlayer](members/Sherefox/CEVPlayer.md) by Sherefox: Video playback full screen, on materials and in UI. Rewrite of the [original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin).
-- [ComponentsPlus](members/BingLeon/ComponentsPlus.md) by BingLeon: Adds helper components that expose more engine functions to Schematyc and C++, such as animation, physics, ragdoll, camera, network and behavior tree helpers.
-- [CryNoesis](members/Von%20Bismarck/CryNoesis.md) by Von Bismarck: Noesis GUI integration for CRYENGINE.
-- [CryOdin](members/Von%20Bismarck/CryOdin.md) by Von Bismarck: In-game voice and text chat through 4Players ODIN, with 3D voices, HRTF, reverb, radio effects, push to talk and dedicated server support. Works without engine changes.
-- [CrythonNative](members/Sherefox/CrythonNative.md) by Sherefox: Sandbox plugin that exposes the engine and editor C++ APIs to Sandbox Python.
-- [ECS-AreaTrigger](members/BingLeon/ECS-AreaTrigger.md) by BingLeon: AreaTrigger as an entity component, with a Flow Graph node.
-- [Meld Decal plugin](members/Sherefox/Meld-Decal-plugin.md) by Sherefox: Blends the seam between intersecting models, without rebuilding the engine.
-- [QuixelCEBridge](members/Sherefox/QuixelCEBridge.md) by Sherefox: Sends Megascans assets from Quixel Bridge or Fab straight into Sandbox.
+- [AssetThumbnailStudio](creators/Sherefox/AssetThumbnailStudio.md) by Sherefox: Sandbox plugin that regenerates Asset Browser thumbnails on a lit studio stage.
+- [CEVPlayer](creators/Sherefox/CEVPlayer.md) by Sherefox: Video playback full screen, on materials and in UI. Rewrite of the [original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin).
+- [ComponentsPlus](creators/BingLeon/ComponentsPlus.md) by BingLeon: Adds helper components that expose more engine functions to Schematyc and C++, such as animation, physics, ragdoll, camera, network and behavior tree helpers.
+- [CryNoesis](creators/Von%20Bismarck/CryNoesis.md) by Von Bismarck: Noesis GUI integration for CRYENGINE.
+- [CryOdin](creators/Von%20Bismarck/CryOdin.md) by Von Bismarck: In-game voice and text chat through 4Players ODIN, with 3D voices, HRTF, reverb, radio effects, push to talk and dedicated server support. Works without engine changes.
+- [CrythonNative](creators/Sherefox/CrythonNative.md) by Sherefox: Sandbox plugin that exposes the engine and editor C++ APIs to Sandbox Python.
+- [ECS-AreaTrigger](creators/BingLeon/ECS-AreaTrigger.md) by BingLeon: AreaTrigger as an entity component, with a Flow Graph node.
+- [Meld Decal plugin](creators/Sherefox/Meld-Decal-plugin.md) by Sherefox: Blends the seam between intersecting models, without rebuilding the engine.
+- [QuixelCEBridge](creators/Sherefox/QuixelCEBridge.md) by Sherefox: Sends Megascans assets from Quixel Bridge or Fab straight into Sandbox.
 
 ### Project templates
 
-- [GameSDK-New](members/BingLeon/GameSDK-New.md) by BingLeon: Port of GameSDK to CRYENGINE 5's entity component system and Schematyc, with player, weapons, inventory, NPCs and game rules.
-- [Improved CE5 Project Templates](members/BingLeon/Improved-CE5-Project-Templates.md) by BingLeon: Improved versions of the default project templates, with movement fixes, jumping and added Schematyc variations.
+- [GameSDK-New](creators/BingLeon/GameSDK-New.md) by BingLeon: Port of GameSDK to CRYENGINE 5's entity component system and Schematyc, with player, weapons, inventory, NPCs and game rules.
+- [Improved CE5 Project Templates](creators/BingLeon/Improved-CE5-Project-Templates.md) by BingLeon: Improved versions of the default project templates, with movement fixes, jumping and added Schematyc variations.
 
 ### Tools
 
-- [BCRYExporter](members/brickengineer/BCRYExporter.md) by brickengineer: Blender add-on that exports models, characters, animations, physics proxies and materials to CRYENGINE without going through FBX.
-- [CHERNOZEM FORGE](members/narassvetah/CHERNOZEM-FORGE.md) by narassvetah: Desktop toolkit for naming, batch renaming and converting textures and other game assets, with a CRYENGINE profile that includes `_ddna` packing. Also has profiles for Unreal Engine, Unity, Godot and UNIGINE.
-- [CryEngine Texture Processor](members/Sherefox/CryEngine-Texture-Processor.md) by Sherefox: Turns PBR texture sets and FBX models into engine-ready textures and materials.
-- [CryTextureToolkit](members/LavenderCloud/CryTextureToolkit.md) by LavenderCloud: PowerShell tool with a simple menu for packing and converting textures: gloss into normal map alpha, opacity into diffuse alpha, detail maps, metallic to specular and roughness to gloss.
-- [ReC PhoneTracker](members/Sherefox/ReC-PhoneTracker.md) by Sherefox: Android app that turns a phone into a 6DoF camera tracker and lens controller for ReC Sandbox.
-- [Vertex Color Master Adv CE](members/Dowon/Vertex-Color-Master-Adv-CE.md) by Dowon: Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending.
+- [BCRYExporter](creators/brickengineer/BCRYExporter.md) by brickengineer: Blender add-on that exports models, characters, animations, physics proxies and materials to CRYENGINE without going through FBX.
+- [CHERNOZEM FORGE](creators/narassvetah/CHERNOZEM-FORGE.md) by narassvetah: Desktop toolkit for naming, batch renaming and converting textures and other game assets, with a CRYENGINE profile that includes `_ddna` packing. Also has profiles for Unreal Engine, Unity, Godot and UNIGINE.
+- [CryEngine Texture Processor](creators/Sherefox/CryEngine-Texture-Processor.md) by Sherefox: Turns PBR texture sets and FBX models into engine-ready textures and materials.
+- [CryTextureToolkit](creators/LavenderCloud/CryTextureToolkit.md) by LavenderCloud: PowerShell tool with a simple menu for packing and converting textures: gloss into normal map alpha, opacity into diffuse alpha, detail maps, metallic to specular and roughness to gloss.
+- [ReC PhoneTracker](creators/Sherefox/ReC-PhoneTracker.md) by Sherefox: Android app that turns a phone into a 6DoF camera tracker and lens controller for ReC Sandbox.
+- [Vertex Color Master Adv CE](creators/Dowon/Vertex-Color-Master-Adv-CE.md) by Dowon: Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending.
 
 ### Documentation
 
-- [CRYENGINE 5.7 Documentation](members/Sherefox/CRYENGINE-5.7-Documentation.md) by Sherefox: Unofficial Markdown conversion of Crytek's official documentation.
-- [CRYENGINE 5.7 Python Documentation](members/Sherefox/CRYENGINE-5.7-Python-Documentation.md) by Sherefox: Unofficial guide and API reference for Python in Sandbox, in English and Chinese.
+- [CRYENGINE 5.7 Documentation](creators/Sherefox/CRYENGINE-5.7-Documentation.md) by Sherefox: Unofficial Markdown conversion of Crytek's official documentation.
+- [CRYENGINE 5.7 Python Documentation](creators/Sherefox/CRYENGINE-5.7-Python-Documentation.md) by Sherefox: Unofficial guide and API reference for Python in Sandbox, in English and Chinese.
 
 <!-- index:end -->
 
 ## Adding an entry
 
-1. Create `members/<member name>/` if it does not exist yet, with a `README.md` copied from another member.
+1. Create `creators/<creator name>/` if it does not exist yet, with a `README.md` copied from another creator.
 2. Add one file per entry, copied from an existing one. Leave out the rows that are not known or do not apply.
-3. Run `uv run --no-project python build_index.py` to update this page, the member pages and [TAGS.md](TAGS.md).
+3. Run `uv run --no-project python build_index.py` to update this page, the creator pages and [TAGS.md](TAGS.md).
 
 Needs [uv](https://docs.astral.sh/uv/getting-started/installation/). On Windows: `winget install astral-sh.uv`.
 
