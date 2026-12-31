@@ -1,6 +1,6 @@
 # CRYENGINE Community Directory
 
-A directory of engine branches, patches, shaders, plugins, project templates, code samples, tools and documentation made by the CRYENGINE community. This repository is only an index: every entry links to its author's own page.
+A directory of engine branches, patches, shaders, plugins, project templates, code samples, libraries, tools and documentation made by the CRYENGINE community. This repository is only an index: every entry links to its author's own page.
 
 Each creator has a folder in [creators](creators/), with one file per entry. Entries can also be browsed [by tag](TAGS.md).
 
@@ -16,7 +16,7 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 | [LavenderCloud](creators/LavenderCloud/) | [CryTextureToolkit](creators/LavenderCloud/CryTextureToolkit.md) |
 | [Mazabodo](creators/Mazabodo/) | [CRYENGINE 5.7.1 Custom](creators/Mazabodo/CRYENGINE-5.7.1.md), [CRYENGINE SWF UI from HTML](creators/Mazabodo/CRYENGINE-SWF-UI-from-HTML.md), [Fukouna Shoujo Camera and Player Movement](creators/Mazabodo/Fukouna-Shoujo-Camera-Movement.md) |
 | [narassvetah](creators/narassvetah/) | [CHERNOZEM FORGE](creators/narassvetah/CHERNOZEM-FORGE.md), [CRYENGINE-5.6.7](creators/narassvetah/CRYENGINE-5.6.7.md) |
-| [Sherefox](creators/Sherefox/) | [Asset Browser Thumbnail Improvements](creators/Sherefox/Asset-Browser-Thumbnail-Improvements.md), [AssetThumbnailStudio](creators/Sherefox/AssetThumbnailStudio.md), [Better Motion Blur](creators/Sherefox/Better-Motion-Blur.md), [CEVPlayer](creators/Sherefox/CEVPlayer.md), [CORTDO](creators/Sherefox/CORTDO.md), [CRYENGINE 5.7 Documentation](creators/Sherefox/CRYENGINE-5.7-Documentation.md), [CRYENGINE 5.7 Python Documentation](creators/Sherefox/CRYENGINE-5.7-Python-Documentation.md), [CryEngine Texture Processor](creators/Sherefox/CryEngine-Texture-Processor.md), [CrythonNative](creators/Sherefox/CrythonNative.md), [Meld Decal](creators/Sherefox/Meld-Decal.md), [Meld Decal plugin](creators/Sherefox/Meld-Decal-plugin.md), [QuixelCEBridge](creators/Sherefox/QuixelCEBridge.md), [ReC PhoneTracker](creators/Sherefox/ReC-PhoneTracker.md), [ReC Sandbox](creators/Sherefox/ReC-Sandbox.md), [Terrain System Upgrade](creators/Sherefox/Terrain-System-Upgrade.md) |
+| [Sherefox](creators/Sherefox/) | [Asset Browser Thumbnail Improvements](creators/Sherefox/Asset-Browser-Thumbnail-Improvements.md), [AssetThumbnailStudio](creators/Sherefox/AssetThumbnailStudio.md), [Better Motion Blur](creators/Sherefox/Better-Motion-Blur.md), [CEVPlayer](creators/Sherefox/CEVPlayer.md), [CORTDO](creators/Sherefox/CORTDO.md), [CRYENGINE 5.7 Documentation](creators/Sherefox/CRYENGINE-5.7-Documentation.md), [CRYENGINE 5.7 Python Documentation](creators/Sherefox/CRYENGINE-5.7-Python-Documentation.md), [CryEngine Texture Processor](creators/Sherefox/CryEngine-Texture-Processor.md), [CrythonNative](creators/Sherefox/CrythonNative.md), [Meld Decal](creators/Sherefox/Meld-Decal.md), [Meld Decal plugin](creators/Sherefox/Meld-Decal-plugin.md), [QuixelCEBridge](creators/Sherefox/QuixelCEBridge.md), [ReC PhoneTracker](creators/Sherefox/ReC-PhoneTracker.md), [ReC Sandbox](creators/Sherefox/ReC-Sandbox.md), [Terrain System Upgrade](creators/Sherefox/Terrain-System-Upgrade.md), [XTFrame](creators/Sherefox/XTFrame.md) |
 | [Von Bismarck](creators/Von%20Bismarck/) | [CryNoesis](creators/Von%20Bismarck/CryNoesis.md), [CryOdin](creators/Von%20Bismarck/CryOdin.md) |
 | [yunni](creators/yunni/) | [CryEngineCE](creators/yunni/CryEngineCE.md), [CryThrdPersionShooter](creators/yunni/CryThrdPersionShooter.md), [CryUltralight](creators/yunni/CryUltralight.md) |
 
@@ -64,6 +64,10 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 
 - [Fukouna Shoujo Camera and Player Movement](creators/Mazabodo/Fukouna-Shoujo-Camera-Movement.md) by Mazabodo: Source code of the player camera and locomotion from the game Fukouna Shoujo, with first and third person views, soft lock and camera splines.
 
+### Libraries
+
+- [XTFrame](creators/Sherefox/XTFrame.md) by Sherefox: Library for game UI and vector animation that compiles an HTML/CSS subset and Lottie files into a compact format, for use in any engine or application.
+
 ### Tools
 
 - [BCRYExporter](creators/brickengineer/BCRYExporter.md) by brickengineer: Blender add-on that exports models, characters, animations, physics proxies and materials to CRYENGINE without going through FBX.
@@ -98,6 +102,7 @@ Needs [uv](https://docs.astral.sh/uv/getting-started/installation/). On Windows:
 - **Plugins**: engine or Sandbox plugins, including Python ones
 - **Project templates**: game projects and templates to build your own game on
 - **Code samples**: source code to learn from or adapt, not a ready-made plugin or project
+- **Libraries**: code to build into a game or engine, not tied to CRYENGINE
 - **Tools**: programs, apps and add-ons for other software (such as Blender) that run outside the engine
 - **Documentation**: manuals, references and tutorials
 
