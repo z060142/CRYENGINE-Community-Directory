@@ -72,7 +72,7 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 - [CryEngine Texture Processor](creators/Sherefox/CryEngine-Texture-Processor.md) by Sherefox: Turns PBR texture sets and FBX models into engine-ready textures and materials.
 - [CryTextureToolkit](creators/LavenderCloud/CryTextureToolkit.md) by LavenderCloud: PowerShell tool with a simple menu for packing and converting textures: gloss into normal map alpha, opacity into diffuse alpha, detail maps, metallic to specular and roughness to gloss.
 - [ReC PhoneTracker](creators/Sherefox/ReC-PhoneTracker.md) by Sherefox: Android app that turns a phone into a 6DoF camera tracker and lens controller for ReC Sandbox.
-- [Vertex Color Master Adv CE](creators/Dowon/Vertex-Color-Master-Adv-CE.md) by Dowon: Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending.
+- [Vertex Color Master Adv CE](creators/Dowon/Vertex-Color-Master-Adv-CE.md) by Dowon: Blender add-on for making trees, plants and grass sway in the wind in CRYENGINE. It automatically paints the vertex colors that control vegetation bending, and creates the helpers for touch bending.
 
 ### Documentation
 

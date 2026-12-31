@@ -1,12 +1,12 @@
 # Vertex Color Master Adv CE
 
-Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending.
+Blender add-on for making trees, plants and grass sway in the wind in CRYENGINE. It automatically paints the vertex colors that control vegetation bending, and creates the helpers for touch bending.
 
 | | |
 | --- | --- |
 | **Link** | https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE |
 | **Category** | Tools |
-| **Tags** | `blender` `vertex-color` `vegetation` `ambient-occlusion` `baking` |
+| **Tags** | `vegetation` `wind` `detail-bending` `touch-bending` `vertex-color` `blender` |
 | **Credits** | Fork of [Vertex Color Master](https://github.com/andyp123/blender_vertex_color_master) by Andrew Palmer |
 | **Install** | Prebuilt, installed from disk as a Blender extension |
 | **Download** | [Releases](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE/releases) |

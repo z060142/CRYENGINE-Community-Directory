@@ -6,6 +6,6 @@
 
 ### Tools
 
-- [Vertex Color Master Adv CE](Vertex-Color-Master-Adv-CE.md): Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending.
+- [Vertex Color Master Adv CE](Vertex-Color-Master-Adv-CE.md): Blender add-on for making trees, plants and grass sway in the wind in CRYENGINE. It automatically paints the vertex colors that control vegetation bending, and creates the helpers for touch bending.
 
 <!-- index:end -->
