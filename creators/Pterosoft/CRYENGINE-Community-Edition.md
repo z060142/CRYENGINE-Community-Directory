@@ -12,7 +12,7 @@ Community version of CRYENGINE 5.7 with full screen HLSL shaders, extra image co
 | **Install** | Copy the changed files over the engine source, then build |
 | **Download** | Source; built binaries through the project's Discord after they verify your access to the CRYENGINE source ([details](https://engine.pterosoftstudio.com/download/)) |
 | **Requires** | CRYENGINE 5.7.1 source and SDKs |
-| **Status** | **This is the older version (1.0).** Later versions are led by HPirani and have not been published yet |
+| **Status** | **This is the older version (1.0).** Later versions are in development |
 | **Docs language** | English ([website](https://engine.pterosoftstudio.com/), [guides](https://engine.pterosoftstudio.com/learn/)) |
 | **Written in** | C++, HLSL |
 | **License** | MIT (original work), CRYENGINE license (engine) |
