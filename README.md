@@ -9,6 +9,7 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 - [BingLeon](#bingleon)
 - [brickengineer](#brickengineer)
 - [Dowon](#dowon)
+- [LavenderCloud](#lavendercloud)
 - [narassvetah](#narassvetah)
 - [Sherefox](#sherefox)
 - [Von Bismarck](#von-bismarck)
@@ -62,6 +63,16 @@ A directory of engine branches, feature patches, plugins, tools and documentatio
 | Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Vertex Color Master Adv CE](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE) | - | Blender add-on for vertex colors, updated for current Blender, with automatic setup of CRYENGINE vegetation bending. | `blender` `vertex-color` `vegetation` `ambient-occlusion` `baking` | Fork of [Vertex Color Master](https://github.com/andyp123/blender_vertex_color_master) by Andrew Palmer | Prebuilt, installed from disk as a Blender extension | [Releases](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE/releases) | Blender 4.2 or newer (targets 5.3) | Detail Bending is in release 0.94.0; Grass Patch, Merged Mesh and Touch Bending are only in the source (0.95.0) so far; Boolean breakable is planned | [Images in README](https://github.com/cryenginecitadel-Dowon/blender_vertex_color_master_Adv_CE#readme) | Python | English | GPL-3.0-or-later | 2026-12-08 | 2026-12-12 | - |
+
+---
+
+### LavenderCloud
+
+**Tools**
+
+| Name | Engine version | Description | Tags | Credits | Install | Download | Requires | Status | Demo | Written in | Docs language | License | First published | Last updated | Related |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [CryTextureToolkit](https://discord.com/channels/281533815824973824/1573568253098328245) | - | PowerShell tool with a simple menu for packing and converting textures: gloss into normal map alpha, opacity into diffuse alpha, detail maps, metallic to specular and roughness to gloss. | `textures` `materials` `pbr` `channel-packing` `image-conversion` | - | Run the script with PowerShell, nothing to build | [Discord](https://discord.com/channels/281533815824973824/1573568253098328245) (server members only) | Windows, [ImageMagick](https://imagemagick.org/) 7 | - | - | PowerShell | English | Not stated | 2026-11-21 | - | - |
 
 ---
 
