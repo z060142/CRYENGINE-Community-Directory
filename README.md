@@ -16,6 +16,7 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 | [LavenderCloud](creators/LavenderCloud/) | [CryTextureToolkit](creators/LavenderCloud/CryTextureToolkit.md) |
 | [Mazabodo](creators/Mazabodo/) | [CRYENGINE 5.7.1 Custom](creators/Mazabodo/CRYENGINE-5.7.1.md), [CRYENGINE SWF UI from HTML](creators/Mazabodo/CRYENGINE-SWF-UI-from-HTML.md), [Fukouna Shoujo Camera and Player Movement](creators/Mazabodo/Fukouna-Shoujo-Camera-Movement.md) |
 | [narassvetah](creators/narassvetah/) | [CHERNOZEM FORGE](creators/narassvetah/CHERNOZEM-FORGE.md), [CRYENGINE-5.6.7](creators/narassvetah/CRYENGINE-5.6.7.md) |
+| [Pterosoft](creators/Pterosoft/) | [CRYENGINE Comics Shader](creators/Pterosoft/CRYENGINE-Comics-Shader.md), [CRYENGINE Community Edition](creators/Pterosoft/CRYENGINE-Community-Edition.md), [CRYENGINE DXC Shader Compiler](creators/Pterosoft/CRYENGINE-DXC-Shader-Compiler.md), [CRYENGINE HLSL Shader Loading](creators/Pterosoft/CRYENGINE-HLSL-Shader-Loading.md), [CRYENGINE Physics Sound Manager](creators/Pterosoft/CRYENGINE-Physics-Sound-Manager.md), [CRYENGINE Player Component](creators/Pterosoft/CRYENGINE-Player-Component.md), [CRYENGINE Scaleform Video Playback](creators/Pterosoft/CRYENGINE-Scaleform-Video-Playback.md), [CRYENGINE Texture Sharpening Shader](creators/Pterosoft/CRYENGINE-Texture-Sharpening-Shader.md), [Graphics Pipeline New Stage Samples](creators/Pterosoft/Graphics-Pipeline-New-Stage-Samples.md) |
 | [Sherefox](creators/Sherefox/) | [Asset Browser Thumbnail Improvements](creators/Sherefox/Asset-Browser-Thumbnail-Improvements.md), [AssetThumbnailStudio](creators/Sherefox/AssetThumbnailStudio.md), [Better Motion Blur](creators/Sherefox/Better-Motion-Blur.md), [CEVPlayer](creators/Sherefox/CEVPlayer.md), [CORTDO](creators/Sherefox/CORTDO.md), [CRYENGINE 5.7 Documentation](creators/Sherefox/CRYENGINE-5.7-Documentation.md), [CRYENGINE 5.7 Python Documentation](creators/Sherefox/CRYENGINE-5.7-Python-Documentation.md), [CryEngine Texture Processor](creators/Sherefox/CryEngine-Texture-Processor.md), [CrythonNative](creators/Sherefox/CrythonNative.md), [Meld Decal](creators/Sherefox/Meld-Decal.md), [Meld Decal plugin](creators/Sherefox/Meld-Decal-plugin.md), [QuixelCEBridge](creators/Sherefox/QuixelCEBridge.md), [ReC PhoneTracker](creators/Sherefox/ReC-PhoneTracker.md), [ReC Sandbox](creators/Sherefox/ReC-Sandbox.md), [Terrain System Upgrade](creators/Sherefox/Terrain-System-Upgrade.md) |
 | [Von Bismarck](creators/Von%20Bismarck/) | [CryNoesis](creators/Von%20Bismarck/CryNoesis.md), [CryOdin](creators/Von%20Bismarck/CryOdin.md) |
 | [yunni](creators/yunni/) | [CryEngineCE](creators/yunni/CryEngineCE.md), [CryThrdPersionShooter](creators/yunni/CryThrdPersionShooter.md), [CryUltralight](creators/yunni/CryUltralight.md) |
@@ -25,6 +26,7 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 ### Engine branches
 
 - [CRYENGINE 5.7.1 Custom](creators/Mazabodo/CRYENGINE-5.7.1.md) by Mazabodo: Collection of rendering features, Sandbox tools and fixes on top of stock CRYENGINE 5.7.1, with one commit per feature so they can be picked individually.
+- [CRYENGINE Community Edition](creators/Pterosoft/CRYENGINE-Community-Edition.md) by Pterosoft: Community version of CRYENGINE 5.7 with full screen HLSL shaders, extra image controls, better rain, editor styles and rendering fixes.
 - [CRYENGINE-5.6.7](creators/narassvetah/CRYENGINE-5.6.7.md) by narassvetah: Engine branch with Lumetri-style colour grading in the environment editor, lens rain effects, and added scope lens, glass liquid and metal flakes shaders.
 - [CryEngineCE](creators/yunni/CryEngineCE.md) by yunni: Engine branch that brings CRYENGINE to web browsers (WebGPU) and macOS (Metal), adds static DDGI and a new UI system, and removes much of the legacy code.
 - [ReC Sandbox](creators/Sherefox/ReC-Sandbox.md) by Sherefox: Customized engine build for virtual film making, with a physical camera, scene-referred lighting and colour grading.
@@ -34,18 +36,25 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 - [Asset Browser Thumbnail Improvements](creators/Sherefox/Asset-Browser-Thumbnail-Improvements.md) by Sherefox: Engine patch that fixes and improves the stock thumbnail generation.
 - [Better Motion Blur](creators/Sherefox/Better-Motion-Blur.md) by Sherefox: Engine patch that adds a second, depth-aware motion blur filter.
 - [CORTDO](creators/Sherefox/CORTDO.md) by Sherefox: Engine patch for more accurate directional occlusion than the stock SSDO, building on [CORTAO](https://github.com/theagentd/CORTAO) by Daniel Isheden.
+- [CRYENGINE DXC Shader Compiler](creators/Pterosoft/CRYENGINE-DXC-Shader-Compiler.md) by Pterosoft: Adds Microsoft's DXC shader compiler to the engine, so it can compile modern HLSL shaders, including ones for ray tracing.
+- [CRYENGINE HLSL Shader Loading](creators/Pterosoft/CRYENGINE-HLSL-Shader-Loading.md) by Pterosoft: Loads full screen HLSL shaders at runtime on DX12 and recompiles them when the file changes, without rebuilding the engine.
 - [Meld Decal](creators/Sherefox/Meld-Decal.md) by Sherefox: Engine patch version of the Meld Decal plugin.
 - [Terrain System Upgrade](creators/Sherefox/Terrain-System-Upgrade.md) by Sherefox: Engine patches for blending meshes into terrain, placeable terrain plates and non-destructive baking.
 
 ### Shaders
 
 - [CE5-CelShader](creators/BingLeon/CE5-CelShader.md) by BingLeon: Cel shader for CRYENGINE 5, made of shader files only.
+- [CRYENGINE Comics Shader](creators/Pterosoft/CRYENGINE-Comics-Shader.md) by Pterosoft: Full screen shader with a comic book look, inspired by The Walking Dead games.
+- [CRYENGINE Texture Sharpening Shader](creators/Pterosoft/CRYENGINE-Texture-Sharpening-Shader.md) by Pterosoft: Replaces the default sharpening shader with an improved one that also sharpens textures.
 
 ### Plugins
 
 - [AssetThumbnailStudio](creators/Sherefox/AssetThumbnailStudio.md) by Sherefox: Sandbox plugin that regenerates Asset Browser thumbnails on a lit studio stage.
 - [CEVPlayer](creators/Sherefox/CEVPlayer.md) by Sherefox: Video playback full screen, on materials and in UI. Rewrite of the [original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin).
 - [ComponentsPlus](creators/BingLeon/ComponentsPlus.md) by BingLeon: Adds helper components that expose more engine functions to Schematyc and C++, such as animation, physics, ragdoll, camera, network and behavior tree helpers.
+- [CRYENGINE Physics Sound Manager](creators/Pterosoft/CRYENGINE-Physics-Sound-Manager.md) by Pterosoft: Component that adds movement and collision sounds to physics objects.
+- [CRYENGINE Player Component](creators/Pterosoft/CRYENGINE-Player-Component.md) by Pterosoft: Player character component with camera, input, animation, physics and footstep sounds that depend on the surface.
+- [CRYENGINE Scaleform Video Playback](creators/Pterosoft/CRYENGINE-Scaleform-Video-Playback.md) by Pterosoft: Brings GameSDK's Scaleform video playback and its Flow Graph node to projects without GameSDK.
 - [CryNoesis](creators/Von%20Bismarck/CryNoesis.md) by Von Bismarck: Noesis GUI integration for CRYENGINE.
 - [CryOdin](creators/Von%20Bismarck/CryOdin.md) by Von Bismarck: In-game voice and text chat through 4Players ODIN, with 3D voices, HRTF, reverb, radio effects, push to talk and dedicated server support. Works without engine changes.
 - [CrythonNative](creators/Sherefox/CrythonNative.md) by Sherefox: Sandbox plugin that exposes the engine and editor C++ APIs to Sandbox Python.
@@ -63,6 +72,7 @@ Each creator has a folder in [creators](creators/), with one file per entry. Ent
 ### Code samples
 
 - [Fukouna Shoujo Camera and Player Movement](creators/Mazabodo/Fukouna-Shoujo-Camera-Movement.md) by Mazabodo: Source code of the player camera and locomotion from the game Fukouna Shoujo, with first and third person views, soft lock and camera splines.
+- [Graphics Pipeline New Stage Samples](creators/Pterosoft/Graphics-Pipeline-New-Stage-Samples.md) by Pterosoft: Sample files that show how to add a new stage to the graphics pipeline.
 
 ### Tools
 
