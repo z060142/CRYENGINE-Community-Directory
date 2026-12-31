@@ -24,10 +24,6 @@
 - [Meld Decal plugin](Meld-Decal-plugin.md): Blends the seam between intersecting models, without rebuilding the engine.
 - [QuixelCEBridge](QuixelCEBridge.md): Sends Megascans assets from Quixel Bridge or Fab straight into Sandbox.
 
-### Libraries
-
-- [XTFrame](XTFrame.md): Library for game UI and vector animation that compiles an HTML/CSS subset and Lottie files into a compact format, for use in any engine or application.
-
 ### Tools
 
 - [CryEngine Texture Processor](CryEngine-Texture-Processor.md): Turns PBR texture sets and FBX models into engine-ready textures and materials.

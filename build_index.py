@@ -10,7 +10,7 @@ ROOT = Path(__file__).parent
 CREATORS = ROOT / "creators"
 CATEGORIES = [
     "Engine branches", "Feature patches", "Shaders", "Plugins",
-    "Project templates", "Code samples", "Libraries", "Tools", "Documentation",
+    "Project templates", "Code samples", "Tools", "Documentation",
 ]
 START, END = "<!-- index:start -->", "<!-- index:end -->"
 
