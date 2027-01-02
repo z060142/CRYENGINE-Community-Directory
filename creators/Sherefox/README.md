@@ -6,7 +6,7 @@
 
 ### Engine branches
 
-- [ReC Sandbox](ReC-Sandbox.md): Customized engine build for virtual film making, with a physical camera, scene-referred lighting and colour grading.
+- [ReC Sandbox](ReC-Sandbox.md): Customized engine build for virtual film making, with a physical camera, scene-referred lighting, colour grading and film grain, plus extra global illumination, terrain and MikuMikuDance tools.
 
 ### Feature patches
 
@@ -20,6 +20,7 @@
 
 - [AssetThumbnailStudio](AssetThumbnailStudio.md): Sandbox plugin that regenerates Asset Browser thumbnails on a lit studio stage.
 - [CEVPlayer](CEVPlayer.md): Video playback full screen, on materials and in UI. Rewrite of the [original](https://github.com/afrostalin/CEVPlayer) by Ilya Chernetsov (afrostalin).
+- [CryMMD Tool](CryMMD-Tool.md): MikuMikuDance import and playback for the Sandbox: models, dances, poses, cameras, lights and music, with toon shading and moving hair and clothes.
 - [CrythonNative](CrythonNative.md): Sandbox plugin that exposes the engine and editor C++ APIs to Sandbox Python.
 - [Meld Decal plugin](Meld-Decal-plugin.md): Blends the seam between intersecting models, without rebuilding the engine.
 - [QuixelCEBridge](QuixelCEBridge.md): Sends Megascans assets from Quixel Bridge or Fab straight into Sandbox.
