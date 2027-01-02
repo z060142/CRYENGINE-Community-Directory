@@ -13,9 +13,10 @@ MikuMikuDance import and playback for the Sandbox: models, dances, poses, camera
 | **Download** | Source |
 | **Requires** | Windows 10 or later, CRYENGINE 5.7.1 source and SDKs, Visual Studio 2022 |
 | **Status** | D3D11 only. Import, playback and looks were tested on a plain 5.7.1 build; game mode, music and video recording only inside ReC Sandbox ([known limits](https://github.com/z060142/CryMMDTool/blob/main/src/Code/CryPlugins/CryMMD/docs/known-limits.md)) |
+| **Demo** | [Video](https://www.youtube.com/watch?v=dyHdV7Yq_7s) |
 | **Written in** | C++, HLSL |
 | **Docs language** | English ([user guide](https://github.com/z060142/CryMMDTool/blob/main/src/Code/CryPlugins/CryMMD/docs/user-guide.md)) |
-| **License** | All rights reserved (original work), CRYENGINE license (engine-derived parts) |
+| **License** | MIT (original work), CRYENGINE license (engine-derived parts) |
 | **First published** | 2027-01-02 |
 | **Last updated** | 2027-01-02 |
 | **Related** | [ReC Sandbox](ReC-Sandbox.md) (includes it) |
